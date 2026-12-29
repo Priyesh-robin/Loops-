@@ -96,28 +96,33 @@
 
 
 
-# Q) Print numbers from 1 to 500
+# # Q) Print numbers from 1 to 500
 
-# You cannot use for loop , while loop , print 1000 times
+# # You cannot use for loop , while loop , print 1000 times
 
-def num(n):
-    if n==501:
-        return None
-    print(n)
-    num(n+1)
+# def num(n):
+#     if n==501:
+#         return None
+#     print(n)
+#     num(n+1)
 
-num(1)
-
-
+# num(1)
 
 
-# Q) Print numbers from 500 to 1
 
-def num(n):
-    if n==501:
-        return None
-    num(n+1)
-    print(n)
 
-num(1)
+# # Q) Print numbers from 500 to 1
+
+# def num(n):
+#     if n==501:
+#         return None
+#     num(n+1)
+#     print(n)
+
+# num(1)
+
+
+
+
+
 
