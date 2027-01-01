@@ -52,7 +52,7 @@
 
 # -> List Traversing
 
-a = [10,20,30,40,50]
+# a = [10,20,30,40,50]
 
 # # Method 1 :- Traversing over elements
 
@@ -131,27 +131,27 @@ a = [10,20,30,40,50]
 
 
 
-# ii) Binary Search
+# # ii) Binary Search
 
 
-a = [10,20,30,40,50,60,70,80,90]
+# a = [10,20,30,40,50,60,70,80,90]
 
-Start = 0
-Stop = len(a)-1
-target = int(input("Tell your number :- "))
+# Start = 0
+# Stop = len(a)-1
+# target = int(input("Tell your number :- "))
 
 
-while Start <= Stop:
-    mid = (Start + Stop) // 2
-    if a[mid] == target:
-        print("Element Found")
-        break
-    elif a[mid] < target:
-        Start = mid + 1
-    else:
-        Stop = mid - 1
-else:
-    print("Element Not Found")
+# while Start <= Stop:
+#     mid = (Start + Stop) // 2
+#     if a[mid] == target:
+#         print("Element Found")
+#         break
+#     elif a[mid] < target:
+#         Start = mid + 1
+#     else:
+#         Stop = mid - 1
+# else:
+#     print("Element Not Found")
 
 
 

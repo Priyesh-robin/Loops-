@@ -68,7 +68,7 @@
 
 
 
-# # Sorting a list in ascending order 
+# # Q5) Sorting a list in ascending order  ( Blubble sort )
 
 # a = [12,23,84,10,20]
 
@@ -79,6 +79,117 @@
 
 # print(a)
 
+
+
+
+# # Q6) Rotate a list to the right by k steps using loop
+
+# a = [1,2,3,4,5]
+# k = 2
+# i = 0
+# while i < k:
+#     last = a[-1]
+#     for j in range(len(a)-1,0,-1):
+#         a[j] = a[j-1]
+#     a[0] = last
+#     i += 1
+
+# print(a)
+
+
+# # Method 2 -> Using pop() and insert()
+
+# a = [1,2,3,4,5]
+# k = 2
+
+# for i in range(k):
+#     Last = a.pop()
+#     a.insert(0,Last)
+# print(a)
+
+
+
+
+# # Q7) Write a python program to find the second largest number in a list
+
+
+# # Method 1 -> Using sort()
+
+# a = [2,96,69,77,145,20]
+# a.sort()
+# print(a[-2])
+
+
+# # Method 2 -> Without using sort()
+
+# a = [2,96,69,77,145,20]
+# largest = a[0]
+# second_largest = a[0]
+
+# for i in a:
+#     if i > largest:
+#         second_largest = largest
+#         largest = i
+#     elif i > second_largest and i != largest:
+#         second_largest = i
+
+# print(second_largest) 
+
+
+# # # Method 3 -> Using pop() and max()
+
+# a = [2,96,69,77,145,20]
+# largest = max(a)
+# a.pop(a.index(largest))
+# second_largest = max(a)
+# print(second_largest)
+
+
+
+# # Method 4 -> 
+
+# a = [2,96,69,77,145,20]
+
+# largest = a[0]
+
+# for i in a:
+#     if i > largest:
+#         largest = i
+
+# a.pop(a.index(largest))
+# second_largest = max(a)
+# print(second_largest)
+
+
+
+
+# # Q8) write code to merge two lists and sort it in ascending order
+
+
+# # Method 1 -> Using extend() and sort()
+
+# a = [10,70,30,80]
+# b = [50,60,20,40]
+
+# a.extend(b)
+# a.sort()
+# print(a)
+
+
+# # Method 2 -> Without using sort() and extend()
+
+# a = [10,70,30,80]
+# b = [50,60,20,40]
+# c = []
+# c.extend(a)
+# c.extend(b)
+
+# for j in range(len(c)-1):
+#     for i in range(len(c)-1):
+#         if c[i] > c[i+1]:
+#             c[i], c[i+1] = c[i+1], c[i]
+
+# print(c)
 
 
 
